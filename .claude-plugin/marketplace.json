@@ -1,0 +1,8 @@
+{
+  "name": "buildproof",
+  "description": "BuildProof: proof gate for AI-written code.",
+  "owner": { "name": "MGR Integrated Digital", "email": "support@mgrprosnetwork.com" },
+  "plugins": [
+    { "name": "buildproof", "source": "./plugins/buildproof", "description": "Proof gate for AI-written code: Claude cannot finish until the build and tests really pass, with no weakened tests." }
+  ]
+}
