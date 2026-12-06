@@ -1,0 +1,15 @@
+{
+  "name": "buildproof",
+  "version": "1.0.0",
+  "description": "Proof gate for AI-written code. When Claude says it is done, BuildProof runs your build and tests and checks that no test was deleted, skipped or weakened. If the change is not proven, Claude is sent back to fix the real cause.",
+  "author": { "name": "MGR Integrated Digital", "email": "support@mgrprosnetwork.com", "url": "https://buildproof.mgrprosnetwork.com" },
+  "homepage": "https://buildproof.mgrprosnetwork.com",
+  "repository": "https://github.com/pini-crypto/buildproof-claude-plugin",
+  "license": "SEE LICENSE IN LICENSE.txt",
+  "icon": "icon.png",
+  "keywords": ["testing", "verification", "ai-safety", "code-review", "ci", "proof"],
+  "documentationUrl": "https://buildproof.mgrprosnetwork.com",
+  "supportUrl": "mailto:support@mgrprosnetwork.com",
+  "privacyPolicyUrl": "https://buildproof.mgrprosnetwork.com/privacy.html",
+  "termsOfServiceUrl": "https://buildproof.mgrprosnetwork.com/terms.html"
+}
